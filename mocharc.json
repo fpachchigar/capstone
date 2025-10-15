@@ -1,0 +1,7 @@
+{
+  "spec": [
+    "src/lib/controllers/__tests__/**/*.test.js"
+  ],
+  "node-option": ["import=./mocha.setup.js"],
+  "recursive": true
+}

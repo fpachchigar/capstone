@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "babyId": 1,
+    "userId": 1,
+    "name": "Mom",
+    "email": "mom@example.com",
+    "relationship": "parent",
+    "role": "primary_caregiver",
+    "permissions": {
+      "view": true,
+      "edit": true,
+      "delete": true,
+      "invite": true,
+      "share": true
+    },
+    "status": "active",
+    "inviteStatus": "accepted",
+    "lastActive": "2024-10-07T10:30:00.000Z",
+    "avatar": null,
+    "phoneNumber": null,
+    "notes": "",
+    "invitedBy": null,
+    "dateInvited": "2024-09-01T10:00:00.000Z",
+    "dateJoined": "2024-09-01T10:00:00.000Z",
+    "dateCreated": "2024-09-01T10:00:00.000Z",
+    "dateUpdated": "2024-10-07T10:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "babyId": 1,
+    "userId": null,
+    "name": "Dad",
+    "email": "dad@example.com",
+    "relationship": "parent",
+    "role": "caregiver",
+    "permissions": {
+      "view": true,
+      "edit": true,
+      "delete": false,
+      "invite": false,
+      "share": true
+    },
+    "status": "active",
+    "inviteStatus": "accepted",
+    "lastActive": "2024-10-07T08:00:00.000Z",
+    "avatar": null,
+    "phoneNumber": "+1234567890",
+    "notes": "",
+    "invitedBy": 1,
+    "dateInvited": "2024-09-01T11:00:00.000Z",
+    "dateJoined": "2024-09-01T12:00:00.000Z",
+    "dateCreated": "2024-09-01T11:00:00.000Z",
+    "dateUpdated": "2024-10-07T08:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "babyId": 1,
+    "userId": null,
+    "name": "Grandma Sarah",
+    "email": "grandma@example.com",
+    "relationship": "grandparent",
+    "role": "viewer",
+    "permissions": {
+      "view": true,
+      "edit": false,
+      "delete": false,
+      "invite": false,
+      "share": true
+    },
+    "status": "active",
+    "inviteStatus": "accepted",
+    "lastActive": "2024-10-06T19:00:00.000Z",
+    "avatar": null,
+    "phoneNumber": null,
+    "notes": "Lives in another city",
+    "invitedBy": 1,
+    "dateInvited": "2024-09-02T10:00:00.000Z",
+    "dateJoined": "2024-09-02T15:00:00.000Z",
+    "dateCreated": "2024-09-02T10:00:00.000Z",
+    "dateUpdated": "2024-10-06T19:00:00.000Z"
+  }
+]

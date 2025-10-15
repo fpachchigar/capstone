@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "babyId": 1,
+    "sharedBy": 1,
+    "contentType": "milestone",
+    "title": "First Smile",
+    "description": "Emma gave us her first real smile today! Such a precious moment.",
+    "mediaUrl": null,
+    "thumbnailUrl": null,
+    "milestoneType": "social",
+    "babyAge": "5w 2d",
+    "reactions": [
+      {
+        "userId": 1,
+        "type": "heart",
+        "dateCreated": "2024-10-06T15:30:00.000Z"
+      },
+      {
+        "userId": 2,
+        "type": "celebrate",
+        "dateCreated": "2024-10-06T16:00:00.000Z"
+      }
+    ],
+    "comments": [
+      {
+        "id": 1,
+        "userId": 2,
+        "comment": "So beautiful! Can't wait to see her smile in person.",
+        "dateCreated": "2024-10-06T16:05:00.000Z"
+      },
+      {
+        "id": 2,
+        "userId": 3,
+        "comment": "What a sweetheart! Grandma loves you Emma! ❤️",
+        "dateCreated": "2024-10-06T19:15:00.000Z"
+      }
+    ],
+    "visibility": "family",
+    "tags": ["milestone", "smile", "precious"],
+    "dateShared": "2024-10-06T15:00:00.000Z",
+    "dateCreated": "2024-10-06T15:00:00.000Z",
+    "dateUpdated": "2024-10-06T19:15:00.000Z"
+  },
+  {
+    "id": 2,
+    "babyId": 1,
+    "sharedBy": 2,
+    "contentType": "activity",
+    "title": "Tummy Time Success",
+    "description": "Emma held her head up for 30 seconds during tummy time today!",
+    "mediaUrl": null,
+    "thumbnailUrl": null,
+    "milestoneType": "physical",
+    "babyAge": "5w 0d",
+    "reactions": [
+      {
+        "userId": 1,
+        "type": "celebrate",
+        "dateCreated": "2024-10-04T20:00:00.000Z"
+      }
+    ],
+    "comments": [
+      {
+        "id": 3,
+        "userId": 1,
+        "comment": "Great job with tummy time! She's getting so strong.",
+        "dateCreated": "2024-10-04T20:05:00.000Z"
+      }
+    ],
+    "visibility": "family",
+    "tags": ["tummy-time", "development", "strong"],
+    "dateShared": "2024-10-04T19:45:00.000Z",
+    "dateCreated": "2024-10-04T19:45:00.000Z",
+    "dateUpdated": "2024-10-04T20:05:00.000Z"
+  }
+]

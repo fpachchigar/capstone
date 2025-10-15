@@ -1,0 +1,53 @@
+[
+  {
+    "id": 1,
+    "babyId": 1,
+    "measurementDate": "2024-09-01T10:30:00.000Z",
+    "weight": 7.2,
+    "length": 20.5,
+    "headCircumference": 14.2,
+    "weightPercentile": 50,
+    "lengthPercentile": 45,
+    "headCircumferencePercentile": 55,
+    "milestones": ["birth"],
+    "notes": "Birth measurements",
+    "measuredBy": "doctor",
+    "location": "hospital",
+    "dateCreated": "2024-09-01T10:30:00.000Z",
+    "dateUpdated": "2024-09-01T10:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "babyId": 1,
+    "measurementDate": "2024-09-15T14:00:00.000Z",
+    "weight": 7.8,
+    "length": 21.0,
+    "headCircumference": 14.5,
+    "weightPercentile": 55,
+    "lengthPercentile": 50,
+    "headCircumferencePercentile": 60,
+    "milestones": ["2-week-checkup"],
+    "notes": "Healthy growth at 2 weeks",
+    "measuredBy": "doctor",
+    "location": "clinic",
+    "dateCreated": "2024-09-15T14:30:00.000Z",
+    "dateUpdated": "2024-09-15T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "babyId": 1,
+    "measurementDate": "2024-10-01T16:20:00.000Z",
+    "weight": 8.5,
+    "length": 21.5,
+    "headCircumference": 15.0,
+    "weightPercentile": 60,
+    "lengthPercentile": 55,
+    "headCircumferencePercentile": 65,
+    "milestones": ["1-month-checkup", "holds-head-up"],
+    "notes": "Great progress at 1 month",
+    "measuredBy": "doctor",
+    "location": "clinic",
+    "dateCreated": "2024-10-01T16:30:00.000Z",
+    "dateUpdated": "2024-10-01T16:30:00.000Z"
+  }
+]

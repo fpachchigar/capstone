@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "userId": 2,
+    "name": "John Doe",
+    "birthDate": "2025-10-01",
+    "birthWeight": 7.2,
+    "birthLength": 20.5,
+    "gender": "male",
+    "currentWeight": 7.2,
+    "currentLength": 20.5,
+    "bloodType": "A+",
+    "allergies": "No",
+    "medicalConditions": "No",
+    "profileImage": null,
+    "notes": "",
+    "dateCreated": "2025-10-07T12:57:49.212Z",
+    "dateUpdated": "2025-10-07T12:57:49.212Z"
+  }
+]

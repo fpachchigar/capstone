@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "recordDate": "2024-10-07T07:00:00.000Z",
+    "recordType": "daily_check",
+    "moodRating": 4,
+    "energyLevel": 3,
+    "painLevel": 2,
+    "sleepQuality": 3,
+    "sleepHours": 6.5,
+    "symptoms": ["fatigue", "back pain"],
+    "breastfeedingIssues": [],
+    "pumpingSessions": 0,
+    "notes": "Feeling better today, back pain from lifting",
+    "dateCreated": "2024-10-07T07:15:00.000Z",
+    "dateUpdated": "2024-10-07T07:15:00.000Z"
+  },
+  {
+    "id": 2,
+    "userId": 1,
+    "recordDate": "2024-10-15T10:00:00.000Z",
+    "recordType": "appointment",
+    "appointmentType": "postpartum_check",
+    "provider": "Dr. Smith",
+    "appointmentDate": "2024-10-15T10:00:00.000Z",
+    "appointmentNotes": "6-week postpartum checkup",
+    "notes": "Scheduled checkup",
+    "dateCreated": "2024-10-01T12:00:00.000Z",
+    "dateUpdated": "2024-10-01T12:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "userId": 1,
+    "recordDate": "2024-10-06T07:30:00.000Z",
+    "recordType": "daily_check",
+    "moodRating": 3,
+    "energyLevel": 2,
+    "painLevel": 3,
+    "sleepQuality": 2,
+    "sleepHours": 5.0,
+    "symptoms": ["fatigue", "mood swings"],
+    "breastfeedingIssues": ["sore nipples"],
+    "pumpingSessions": 1,
+    "notes": "Tough night with baby, feeling tired",
+    "dateCreated": "2024-10-06T08:00:00.000Z",
+    "dateUpdated": "2024-10-06T08:00:00.000Z"
+  }
+]

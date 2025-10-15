@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "babyId": 1,
+    "type": "feeding",
+    "dateTime": "2025-10-08T04:55",
+    "feedingType": "bottle",
+    "amount": "3.5",
+    "duration": "",
+    "side": "left",
+    "startTime": "",
+    "endTime": "",
+    "sleepQuality": "good",
+    "diaperType": "wet",
+    "milestone": "",
+    "description": "",
+    "notes": "N/A",
+    "createdBy": 2,
+    "dateCreated": "2025-10-08T04:57:40.195Z",
+    "dateUpdated": "2025-10-08T04:57:40.195Z"
+  },
+  {
+    "id": 2,
+    "babyId": 1,
+    "type": "feeding",
+    "dateTime": "2025-10-08T04:57",
+    "feedingType": "breast",
+    "amount": "",
+    "duration": "15",
+    "side": "left",
+    "startTime": "",
+    "endTime": "",
+    "sleepQuality": "good",
+    "diaperType": "wet",
+    "milestone": "",
+    "description": "",
+    "notes": "Test",
+    "createdBy": 2,
+    "dateCreated": "2025-10-08T04:58:18.863Z",
+    "dateUpdated": "2025-10-08T04:58:18.863Z"
+  }
+]
